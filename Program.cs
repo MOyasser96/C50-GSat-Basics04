@@ -101,20 +101,44 @@ namespace C50_GSat_Basics04
 
             //#endregion
 
-            #region Question 8
+            //#region Question 8
 
-            // Question 8: Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }. Call it with your prices array and print prices.Length afterward.
+            //// Question 8: Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }. Call it with your prices array and print prices.Length afterward.
 
-            static void ReplaceArray(ref double[] prices)
+            //static void ReplaceArray(ref double[] prices)
+            //{
+            //    prices = new double[] { 10.0, 12.5, 15.0 };
+            //}
+
+            //double[] prices = { 25.5, 40.0, 33.75 };
+
+            //ReplaceArray(ref prices);
+            //Console.WriteLine(prices.Length);
+
+            //#endregion
+
+            #region Question 9
+
+            // Question 9: Write a method bool TryGetPrice(string title, out double price) that returns true and sets price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0. Call it
+            // with title = "Clean Code" and print the price if found
+
+            static bool TryGetPrice(string title, out double price)
             {
-                prices = new double[] { 10.0, 12.5, 15.0 };
+                if (title == "Clean Code")
+                {
+                    price = 25.5;
+                    return true;
+                }
+                else
+                {
+                    price = 0;
+                    return false;
+                }
+                Console.WriteLine(price);
+
+
+
             }
-
-            double[] prices = { 25.5, 40.0, 33.75 };
-
-            ReplaceArray(ref prices);
-            Console.WriteLine(prices.Length);
-
             #endregion
 
         }
