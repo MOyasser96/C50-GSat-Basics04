@@ -157,17 +157,40 @@ namespace C50_GSat_Basics04
 
             //#endregion
 
-            #region Question 11
+            //#region Question 11
 
-            // Question 11: Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
+            //// Question 11: Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
 
 
-            static void PrintBookInfo(string title, int pages = 300)
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine($"Title: {title}, Pages: {pages}");
+            //}
+
+            //PrintBookInfo(pages: 464, title: "Clean Code");
+            //#endregion
+
+
+            #region Question 12
+
+            // Question 12: Write a method PrintAllTitles(params string[] titles) that prints each title on its own line. Call it with three book titles.
+
+            static void PrintAllTitles(params string[] titles)
+
             {
-                Console.WriteLine($"Title: {title}, Pages: {pages}");
+
+                foreach (string title in titles)
+                {
+                    Console.WriteLine(title);
+                }
+
+
             }
 
-            PrintBookInfo(pages: 464, title: "Clean Code");
+            string[] titles = { "Title 1", "Title 2", "Title 3" };
+            PrintAllTitles("Title 1", "Title 2", "Title 3");
+
+
             #endregion
 
         }
