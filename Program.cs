@@ -142,19 +142,32 @@ namespace C50_GSat_Basics04
             //}
             //#endregion
 
-            #region Question 10
-            // Question 10: Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call it once with only a title, and once passing both a title and pages.
+            //#region Question 10
+            //// Question 10: Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call it once with only a title, and once passing both a title and pages.
+
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine($"Title: {title}, Pages: {pages}");
+            //}
+
+            //    PrintBookInfo("Clean Code");
+
+            //    PrintBookInfo("Clean Code", 464);
+
+
+            //#endregion
+
+            #region Question 11
+
+            // Question 11: Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
+
 
             static void PrintBookInfo(string title, int pages = 300)
             {
                 Console.WriteLine($"Title: {title}, Pages: {pages}");
             }
 
-                PrintBookInfo("Clean Code");
-
-                PrintBookInfo("Clean Code", 464);
-            
-
+            PrintBookInfo(pages: 464, title: "Clean Code");
             #endregion
 
         }
