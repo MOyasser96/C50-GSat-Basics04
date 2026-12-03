@@ -1,4 +1,5 @@
-﻿using System.Text.RegularExpressions;
+﻿using System.Text;
+using System.Text.RegularExpressions;
 
 namespace C50_GSat_Basics04
 {
@@ -117,28 +118,43 @@ namespace C50_GSat_Basics04
 
             //#endregion
 
-            #region Question 9
+            // #region Question 9
 
             // Question 9: Write a method bool TryGetPrice(string title, out double price) that returns true and sets price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0. Call it
             // with title = "Clean Code" and print the price if found
 
-            static bool TryGetPrice(string title, out double price)
+            //static bool TryGetPrice(string title, out double price)
+            //{
+            //    if (title == "Clean Code")
+            //    {
+            //        price = 25.5;
+            //        return true;
+            //    }
+            //    else
+            //    {
+            //        price = 0;
+            //        return false;
+            //    }
+            //    Console.WriteLine(price);
+
+
+
+            //}
+            //#endregion
+
+            #region Question 10
+            // Question 10: Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call it once with only a title, and once passing both a title and pages.
+
+            static void PrintBookInfo(string title, int pages = 300)
             {
-                if (title == "Clean Code")
-                {
-                    price = 25.5;
-                    return true;
-                }
-                else
-                {
-                    price = 0;
-                    return false;
-                }
-                Console.WriteLine(price);
-
-
-
+                Console.WriteLine($"Title: {title}, Pages: {pages}");
             }
+
+                PrintBookInfo("Clean Code");
+
+                PrintBookInfo("Clean Code", 464);
+            
+
             #endregion
 
         }
