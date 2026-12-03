@@ -1,4 +1,6 @@
-﻿namespace C50_GSat_Basics04
+﻿using System.Text.RegularExpressions;
+
+namespace C50_GSat_Basics04
 {
     internal class Program
     {
@@ -36,15 +38,33 @@
             //#endregion
 
 
-            #region Question 4
+            // #region Question 4
 
-            // Question 4: Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
+            // // Question 4: Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
 
-           static void PrintBookTitle(string title)
+            //static void PrintBookTitle(string title)
+            // {
+            //     Console.WriteLine("Book title: " + title);
+            // }
+            // PrintBookTitle("Clean Code");
+            // #endregion
+
+            #region Question 5
+            // Question 5: Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward. What do you expect to see, and why?
+
+            static void AddBonusPages(int pages)
             {
-                Console.WriteLine("Book title: " + title);
+                pages += 50;
             }
-            PrintBookTitle("Clean Code");
+
+            int pages = 400;
+
+            AddBonusPages(pages);
+            Console.WriteLine(pages);
+
+            // I expect to see 400 printed because the method AddBonusPages takes a copy of the variable pages, and any changes made to it inside the method do not affect the original variable in Main.
+            
+
             #endregion
 
         }
