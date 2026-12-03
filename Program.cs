@@ -85,19 +85,35 @@ namespace C50_GSat_Basics04
 
             //#endregion
 
-            #region Question 7
+            //#region Question 7
 
-            // Question 7: Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call it and print pages afterward. How is the result different from question 5?
+            //// Question 7: Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call it and print pages afterward. How is the result different from question 5?
 
-            static void AddBonusPagesByRef(ref int pages)
+            //static void AddBonusPagesByRef(ref int pages)
+            //{
+            //    pages += 50;
+
+            //    AddBonusPagesByRef(ref pages);
+
+            //    Console.WriteLine(pages);
+            //}
+            //// The result is different from question 5 because using ref allows the method to modify the original variable in Main, so the changes made inside the method will affect the original variable.
+
+            //#endregion
+
+            #region Question 8
+
+            // Question 8: Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a new array { 10.0, 12.5, 15.0 }. Call it with your prices array and print prices.Length afterward.
+
+            static void ReplaceArray(ref double[] prices)
             {
-                pages += 50;
-
-                AddBonusPagesByRef(ref pages);
-
-                Console.WriteLine(pages);
+                prices = new double[] { 10.0, 12.5, 15.0 };
             }
-            // The result is different from question 5 because using ref allows the method to modify the original variable in Main, so the changes made inside the method will affect the original variable.
+
+            double[] prices = { 25.5, 40.0, 33.75 };
+
+            ReplaceArray(ref prices);
+            Console.WriteLine(prices.Length);
 
             #endregion
 
