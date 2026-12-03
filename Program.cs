@@ -68,20 +68,36 @@ namespace C50_GSat_Basics04
             //#endregion
 
 
-            #region Question 6
+            //#region Question 6
 
-            // Question 6: Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect to see, and why?
+            //// Question 6: Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect to see, and why?
 
-            static void ApplyDiscount(double[] prices)
+            //static void ApplyDiscount(double[] prices)
+            //{
+            //    prices[0] -= 5;
+            //}
+
+            //double[] prices = { 25.5, 40.0 };
+            //ApplyDiscount(prices);
+            //Console.WriteLine(prices[0]);
+
+            //// I expect to see 20.5 printed because the method ApplyDiscount takes a reference to the array prices, and any changes made to it inside the method will affect the original array in Main.
+
+            //#endregion
+
+            #region Question 7
+
+            // Question 7: Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref. Call it and print pages afterward. How is the result different from question 5?
+
+            static void AddBonusPagesByRef(ref int pages)
             {
-                prices[0] -= 5;
+                pages += 50;
+
+                AddBonusPagesByRef(ref pages);
+
+                Console.WriteLine(pages);
             }
-
-            double[] prices = { 25.5, 40.0 };
-            ApplyDiscount(prices);
-            Console.WriteLine(prices[0]);
-
-            // I expect to see 20.5 printed because the method ApplyDiscount takes a reference to the array prices, and any changes made to it inside the method will affect the original array in Main.
+            // The result is different from question 5 because using ref allows the method to modify the original variable in Main, so the changes made inside the method will affect the original variable.
 
             #endregion
 
