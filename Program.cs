@@ -49,21 +49,39 @@ namespace C50_GSat_Basics04
             // PrintBookTitle("Clean Code");
             // #endregion
 
-            #region Question 5
-            // Question 5: Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward. What do you expect to see, and why?
+            //#region Question 5
+            //// Question 5: Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable int pages = 400; and print pages afterward. What do you expect to see, and why?
 
-            static void AddBonusPages(int pages)
+            //static void AddBonusPages(int pages)
+            //{
+            //    pages += 50;
+            //}
+
+            //int pages = 400;
+
+            //AddBonusPages(pages);
+            //Console.WriteLine(pages);
+
+            //// I expect to see 400 printed because the method AddBonusPages takes a copy of the variable pages, and any changes made to it inside the method do not affect the original variable in Main.
+
+
+            //#endregion
+
+
+            #region Question 6
+
+            // Question 6: Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect to see, and why?
+
+            static void ApplyDiscount(double[] prices)
             {
-                pages += 50;
+                prices[0] -= 5;
             }
 
-            int pages = 400;
+            double[] prices = { 25.5, 40.0 };
+            ApplyDiscount(prices);
+            Console.WriteLine(prices[0]);
 
-            AddBonusPages(pages);
-            Console.WriteLine(pages);
-
-            // I expect to see 400 printed because the method AddBonusPages takes a copy of the variable pages, and any changes made to it inside the method do not affect the original variable in Main.
-            
+            // I expect to see 20.5 printed because the method ApplyDiscount takes a reference to the array prices, and any changes made to it inside the method will affect the original array in Main.
 
             #endregion
 
